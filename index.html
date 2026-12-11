@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sudarshan Raval – Video Editor</title>
+  <meta name="description"
+    content="Portfolio of Sudarshan Raval, video editor focused on storytelling, visual quality and engaging captions.">
+  <!-- Favicon: save your profile photo as a square PNG at this path -->
+  <link rel="icon" type="image/png" href="assets/Personal pic.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Timeline navigation: each section is a "clip", the playhead follows your scroll -->
+  <header class="timeline" id="timeline">
+    <a class="timeline__name" href="#home">Sudarshan Raval</a>
+    <nav class="timeline__track" aria-label="Main">
+      <a href="#home" class="clip is-active">Home</a>
+      <a href="#work" class="clip">My Work</a>
+      <a href="#testimonials" class="clip">Testimonials</a>
+      <a href="#faq" class="clip">FAQ</a>
+      <a href="#contact" class="clip">Contact</a>
+      <span class="playhead" id="playhead" aria-hidden="true"></span>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1. HOME -->
+    <section class="hero" id="home">
+      <div class="hero__text">
+        <p class="hero__role">Video Editor</p>
+        <h1>Sudarshan Raval</h1>
+        <p class="hero__bio">I edit videos that hold attention from the first frame to the last. My focus is
+          storytelling, clean visual quality, captions that people actually read, and smooth cuts that never get in the
+          way of the story.</p>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="#work">Watch my work</a>
+          <a class="btn btn--line" href="#contact">Get in touch</a>
+        </div>
+        <dl class="tools">
+          <dt>Editing tools</dt>
+          <dd>Premiere Pro</dd>
+          <dd>After Effects</dd>
+          <dd>Photoshop</dd>
+          <dd>Canva</dd>
+          <dd>CapCut</dd>
+        </dl>
+      </div>
+      <figure class="hero__photo">
+        <img src="assets/Personal pic.jpeg" alt="Portrait of Sudarshan Raval" width="480" height="600">
+      </figure>
+    </section>
+
+    <!-- 2. MY WORK -->
+    <section class="section" id="work">
+      <h2>My Work</h2>
+      <p class="section__intro">Select a video to watch it here on the page.</p>
+
+      <div class="filters" role="group" aria-label="Filter videos">
+        <button class="filter is-active" data-filter="all">All</button>
+        <button class="filter" data-filter="short">Short-form</button>
+        <button class="filter" data-filter="long">Long-form</button>
+        <button class="filter" data-filter="ad">Ads</button>
+      </div>
+
+      <!-- Replace each data-video with a real YouTube video ID. Thumbnails load automatically. -->
+      <div class="grid" id="grid">
+
+        <article class="card" data-category="long"
+          data-video="https://youtube.com/watch?v=qjMtmyFD2do&si=ykm8Phhcm9WeAz8E">
+          <button class="card__thumb" aria-label="Play Documentary title"></button>
+          <h3>Documentary Style</h3>
+          <p>Long-form · Story edit</p>
+        </article>
+
+        <article class="card" data-category="short" data-video="https://youtube.com/shorts/uDvCpi8g_Ow?feature=share">
+          <button class="card__thumb" aria-label="Play Product promo title"></button>
+          <h3>Talking Head</h3>
+          <p>Short-form · Captions, sound design</p>
+        </article>
+
+        <article class="card" data-category="short" data-video="https://youtube.com/shorts/7nLCfJYobmM?feature=share">
+          <button class="card__thumb" aria-label="Play YouTube video title"></button>
+          <h3>Map Animation</h3>
+          <p>Short-form · Map Edit, Graphics</p>
+        </article>
+
+
+        <article class="card" data-category="long"
+          data-video="https://youtube.com/watch?v=ZHQOC-59LPw&si=TM1A7sIeIcX9M_nG">
+          <button class="card__thumb" aria-label="Play Reel title two"></button>
+          <h3>Documentary Style-2</h3>
+          <p>Long-form · Graphics, Cinematic edit</p>
+        </article>
+
+        <article class="card" data-category="long"
+          data-video="https://youtube.com/watch?v=UD6nH0gYbVc&si=-fRWrQ6WGrTaxJ3k">
+          <button class="card__thumb" aria-label="Play YouTube video title"></button>
+          <h3>News Animation</h3>
+          <p>Long-form · Animation, Cinematic</p>
+        </article>
+
+        <article class="card" data-category="short"
+          data-video="https://youtube.com/shorts/QIvPTDNuikU?si=N5T1LqoeJMsbmXgc">
+          <button class="card__thumb" aria-label="Play Reel title one"></button>
+          <h3>Reel title one</h3>
+          <p>Short-form · Captions, pacing</p>
+        </article>
+
+
+        <article class="card" data-category="short"
+          data-video="https://youtube.com/shorts/4LeGQU1B48g?si=gZsZn2wFt6tnpqve">
+          <button class="card__thumb" aria-label="Play Brand ad title"></button>
+          <h3>Youtube shorts</h3>
+          <p>Talking head · Motion graphics</p>
+        </article>
+
+
+
+
+        <article class="card" data-category="short" data-video="https://youtube.com/shorts/Zh0dk9sUyoo?feature=share">
+          <button class="card__thumb" aria-label="Play Product promo title"></button>
+          <h3>Wedding Invitation</h3>
+          <p>Short-form · Motion-Graphics, Occasional Video</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. TESTIMONIALS -->
+    <section class="section" id="testimonials">
+      <h2>Testimonials</h2>
+      <p class="section__intro">Replace the placeholders below with real feedback from your clients.</p>
+      <div class="quotes">
+        <blockquote>
+          <p>Absolutely loved the edit! The transitions and timing were spot on — you perfectly captured the mood we
+            wanted. Professional, creative, and always delivers before deadline!</p>
+          <footer><strong>Sonu</strong>Content Creator, Sonu Vlogs</footer>
+        </blockquote>
+        <blockquote>
+          <p>Edits were clean and exactly how I wanted! You kept the flow natural and added subtle touches that made the
+            video engaging without overdoing anything. Great sense of timing!</p>
+          <footer><strong>Vivek</strong>Tech influencer, Techvivu</footer>
+        </blockquote>
+        <blockquote>
+          <p>Loved how you made even a simple video look polished. The captions, pacing, and smooth transitions really
+            elevated the content. You understand creators’ style so well!</p>
+          <footer><strong>Jay Singh</strong>Online Educator, PW</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- 4. FAQ -->
+    <section class="section" id="faq">
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <div class="faq__item">
+          <h3><button aria-expanded="false">How long does an edit take?</button></h3>
+          <div class="faq__answer">
+            <p>Short-form videos usually take 1–3 days. Longer videos depend on footage and length. I confirm the
+              timeline before I start.</p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <h3><button aria-expanded="false">How do I send you my footage?</button></h3>
+          <div class="faq__answer">
+            <p>Google Drive, Dropbox or WeTransfer all work. Send a link with your raw files and any references you
+              like.</p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <h3><button aria-expanded="false">How many revisions are included?</button></h3>
+          <div class="faq__answer">
+            <p>Two rounds of revisions are included. We can agree on more for larger projects.</p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <h3><button aria-expanded="false">Do you add captions and sound design?</button></h3>
+          <div class="faq__answer">
+            <p>Yes. Captions, music, sound effects and basic motion graphics can all be part of the edit.</p>
+          </div>
+        </div>
+        <div class="faq__item">
+          <h3><button aria-expanded="false">Which formats do you deliver?</button></h3>
+          <div class="faq__answer">
+            <p>MP4 in the resolution and aspect ratio you need: 16:9, 9:16 or 1:1.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CONTACT -->
+    <section class="section contact" id="contact">
+      <div>
+        <h2>Let’s edit your next video</h2>
+        <p class="section__intro">Tell me about your project, footage and deadline. I reply within one working day.</p>
+        <ul class="contact__links">
+          <li><a href="sudarshanraval4@gmail.com">E-mail</a></li>
+          <li><a href="https://www.instagram.com/ravaledits/">Instagram</a></li>
+          <li><a href="https://www.linkedin.com/in/sudarshan-kumar-601185300/">LinkedIn</a></li>
+          <li><a href="https://youtube.com/@yourhandle">YouTube</a></li>
+        </ul>
+      </div>
+      <form id="contactForm" novalidate>
+        <label>Name<input type="text" name="name" required autocomplete="name"></label>
+        <label>Email<input type="email" name="email" required autocomplete="email"></label>
+        <label>About your project<textarea name="message" rows="5" required></textarea></label>
+        <button class="btn btn--solid" type="submit">Send message</button>
+        <p class="form__note" id="formNote" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Sudarshan Raval - All rights reserved</p>
+  </footer>
+
+  <!-- Video player -->
+  <dialog class="player" id="player" aria-label="Video player">
+    <button class="player__close" id="playerClose" aria-label="Close video">Close</button>
+    <div class="player__frame" id="playerFrame"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
